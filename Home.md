@@ -1,9 +1,5 @@
 # Concept Extraction from Competitive Exam Questions
 
-Status: Not Started
-Date Asked: June 8, 2025
-Follow-up Required: No
-
 <aside>
 💡
 
