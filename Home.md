@@ -1,11 +1,15 @@
 # Concept Extraction from Competitive Exam Questions
 
+Status: Not Started
+Date Asked: June 8, 2025
+Follow-up Required: No
+
 <aside>
 💡
 
 **Objective**
 
-Build a program that analyzes a **given set of questions from a competitive exam (e.g., UPSC Ancient History)** and identifies the **underlying concept** being tested in each question (e.g., "Indus Valley Civilization", "Gupta Period Literature", "Ashokan Edicts").
+Build a program that analyzes a given set of questions from a competitive exam (e.g., UPSC - Ancient History) and identifies the **underlying concept** being tested in each question (e.g., "Indus Valley Civilization", "Gupta Period Literature", "Ashokan Edicts").
 
 This tool will help in understanding the conceptual distribution of past questions and potentially aid in curriculum mapping or study analytics.
 
@@ -44,7 +48,7 @@ Question Number,Question,Option A,Option B,Option C,Option D,Answer
 ### **Expected Output**
 
 ```bash
-$ python concept_extractor.py --question path/to/questions.csv
+$ python main.py --subject=ancient_history
 ```
 
 ```bash
@@ -64,17 +68,6 @@ Question Number,Question,Concepts
 
 <aside>
 
-### **Resources**
-
-You may use any resources to enrich the process (practical) including any of the following:
-
-- A pre-built **concept keyword dictionary** (e.g., `harappan`: Harappan Civilization, `edict`: Mauryan Empire, `ashoka`: Ashokan Edicts)
-- Basic NLP techniques (TF-IDF, Named Entity Recognition)
-- Manually annotated examples (small test file)
-</aside>
-
-<aside>
-
 ### **Guidelines**
 
 - Write a README with example LLM prompts and simulated output.
@@ -82,8 +75,12 @@ You may use any resources to enrich the process (practical) including any of the
     
     > "Given the question: <Question>, identify the historical concept(s) this question is based on."
     > 
-- You are **not required to build a classifier**, but if you want to experiment with keyword or rule-based extraction, it's welcome.
-- Keep your code modular and LLM-ready (e.g., with a `llm_interface.py` stub file).
+- You are not required to build a classifier, but if you want to experiment with keyword or rule-based extraction, it's welcome.
+- You're free to use any agent frameworks or processes as you seem fit for your solution for extracting the concepts.
+- You may use any resources to enrich the process (practical) including any of the following:
+    - A pre-built **concept keyword dictionary** (e.g., `harappan`: Harappan Civilization, `edict`: Mauryan Empire, `ashoka`: Ashokan Edicts)
+    - Basic NLP techniques (TF-IDF, Named Entity Recognition)
+    - Manually annotated examples (small test file)
 </aside>
 
 <aside>
@@ -97,6 +94,21 @@ You may use any resources to enrich the process (practical) including any of the
 </aside>
 
 <aside>
+
+### Starter Template
+
+```
+.
+├── main.py                 # Entry point, handles CLI and user code
+├── llm_api.py              # Handles Anthropic API calls, loads API key from .env
+├── csv_reader.py           # Reads CSV from resources/ and returns data
+├── resources/              # Folder containing subject CSVs (ancient_history.csv, math.csv, etc.)
+├── .env                    # Stores Anthropic API key
+├── requirements.txt        # Python dependencies
+├── Makefile                # Run commands
+└── README.md               # Instructions
+```
+
 
 </aside>
 
