@@ -25,7 +25,7 @@ This tool will help in understanding the conceptual distribution of past questio
 You are not required to implement concept extraction using an LLM API (e.g., OpenAI, Anthropic etc) due to API costs. However, **design the program in such a way that an LLM call could be integrated easily later**. You must simulate/test the output by running questions manually through any LLM of your choice and include those results in your submission.
 
 Improvise on the code or suggest methods such that it works across different domains or subjects 
-
+( The csv files are available in the resources folder of this repo)
 Examples;
 
 ```
@@ -174,7 +174,7 @@ Question Number,Question,Concepts
 
 ### Submission Timeline
 
-June 11, Wednesday 11:59 PM.
+June 12, Wednesday 12:00 PM.
 
 </aside>
 
